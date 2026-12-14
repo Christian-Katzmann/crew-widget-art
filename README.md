@@ -1,0 +1,7 @@
+# AI Crew widget art
+
+Character art for the AI Crew iPhone widget: a fox for Claude agents, an owl for Codex agents and a frog for Gemini agents, each working, asleep and asking for you. Transparent PNG, 240 x 240 px.
+
+Original characters, not affiliated with or endorsed by Anthropic, OpenAI or Google.
+
+Files live under a version folder (`v1/`), so links never change under a widget that uses them. New art goes in a new folder.
