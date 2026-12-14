@@ -6,4 +6,4 @@ Original characters, not affiliated with or endorsed by Anthropic, OpenAI or Goo
 
 Files live under a version folder (`v1/`, `v2/`), so links never change under a widget that uses them. New art goes in a new folder.
 
-`v2/mini/` holds the small headcount mascots: the Crew app's own lead mascots (Dot the crab, the fixer robot, the lead puff) working, waiting (with a question-mark box) and idle, 72 to 83 px high.
+`v2/mini/` holds the small headcount mascots: the Crew app's own lead mascots (Dot the crab, the fixer robot, the lead puff) working and waiting (with a question-mark box), 72 to 83 px high.
